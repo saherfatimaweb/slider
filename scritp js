@@ -1,0 +1,13 @@
+
+ let arrowLeft = document.querySelector(".ri-arrow-drop-left-line");
+let arrowRight = document.querySelector(".ri-arrow-drop-right-line");
+
+let slider = document.querySelector(".slider");
+
+arrowRight.addEventListener("click", function () {
+    slider.scrollLeft += 250;
+});
+
+arrowLeft.addEventListener("click", function () {
+    slider.scrollLeft -= 2500;
+});

@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+.main {
+    height: 100vh;
+    width: 100%;
+    /* background: lightcoral; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0000009d;
+   
+}
+.slide {
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    overflow: hidden;
+    padding: 45px 10px;
+     position: relative;
+     justify-content: center;
+}
+.slider {
+    height: 50vh;
+    width: 62%;
+    display: flex;
+    overflow-x: auto;
+    padding: 25px 10px;
+    gap: 10px;
+     position: relative;
+     /* background: lightseagreen; */
+     scroll-behavior: smooth;
+}
+.slider::-webkit-scrollbar {
+    display: none;
+}
+.slide i {
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:5vh;
+    cursor:pointer;
+    z-index:10;
+    backdrop-filter: blur(5px);
+    width:45px;
+    height:45px;
+    background: #fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+ .slide i:first-child {
+    left: 15vw; 
+} 
+.slide i:nth-child(2){
+    right: 15vw;
+}
+
+.slide .slide1, .slide .slide2, .slide .slide3, .slide .slide4, .slide .slide5, .slide .slide6 {
+    height: 35vh;
+    /* width: 50%; */
+    min-width: 240px;
+    background: #fff;
+    padding: 10px 10px;
+}
+.slide .slide1 img, .slide .slide2 img, .slide .slide3 img, .slide .slide4 img, .slide .slide5 img, .slide .slide6 img {
+    height: 18vh;
+    border-radius: 10px;
+    width: 100%;
+}
+.slide .slide1 h2, .slide .slide2 h2, .slide .slide3 h2, .slide .slide4 h2, .slide .slide5 h2, .slide .slide6 h2 {
+    font-size: 2vh;
+    padding-top: 1vh;
+}
+.slide .slide1 p, .slide .slide2 p, .slide .slide3 p, .slide .slide4 p, .slide .slide5 p, .slide .slide6 p{
+    font-size: 1.55vh;
+    line-height: 2vh;
+    text-align: center;
+    padding-top: 1vh;
+    font-family: sans-serif;
+}
+
