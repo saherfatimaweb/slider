@@ -9,5 +9,5 @@ arrowRight.addEventListener("click", function () {
 });
 
 arrowLeft.addEventListener("click", function () {
-    slider.scrollLeft -= 2500;
+    slider.scrollLeft -= 250;
 });
